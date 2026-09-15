@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "tsx server.ts",
-    "build": "next build",
-    "start": "NODE_ENV=production tsx server.ts",
+    "dev": "node init && tsx server.ts",
+    "build": "node init && next build",
+    "start": "node init && NODE_ENV=production tsx server.ts",
     "lint": "eslint"
   },
   "dependencies": {
